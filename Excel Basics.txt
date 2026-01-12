@@ -1,0 +1,94 @@
+﻿EXCEL BASICS ASSIGNMENT
+
+
+1. Explain the difference between Relative , Absolute and Mixed Cell Referencing.  You have the following dataset:
+1. Relative Cell Referencing
+Example: A1
+* This is the default type of reference.
+
+* Both the row and column change when the formula is copied.
+
+Example:
+ If cell C2 contains:
+   * =A2+B2
+
+
+When copied down to C3, it becomes:
+   * =A3+B3
+
+
+✅ Used when the same calculation is repeated for multiple rows or columns.
+________________
+
+
+2. Absolute Cell Referencing
+Example: $A$1
+   * The row and column are locked using $.
+
+   * The reference does not change when copied.
+
+Example:
+ If cell C2 contains:
+      * =A2*$E$1
+
+
+When copied down, it stays:
+      * =A3*$E$1
+
+
+✅ Used for fixed values like tax rates, discounts, or constants.
+________________
+
+
+3. Mixed Cell Referencing
+Examples: $A1 or A$1
+      * One part is fixed, the other changes.
+
+Types:
+         * $A1 → Column A is fixed, row changes
+
+         * A$1 → Row 1 is fixed, column changes
+
+Example:
+            * =$A2*B$1
+
+
+            * Column A stays fixed when copied across.
+
+            * Row 1 stays fixed when copied down.
+
+
+               2. Write a formula to calculate the total sales of Car and Bicyle only only.
+               * Assuming - 
+               * Price column is B
+               * Car price is B2
+               * Bicycle - B3
+               * FORMULA - =SUM(B2:B3)
+3. Using the data below, write a formula to calculate the average sales of items priced above 100 but less than 300
+Assuming - price column- B2:B4 , Sales column - C2:C4
+FORMULA - =AVERAGEIF(B2:B4,”<300”,C2:C4)
+
+4. Count how many customer names are recorded.
+               * 50
+5. Calculate the Total Sales for each row using a formula.
+               * Add a new column (e.g., TotalSales in Column H) and enter this in
+               *  H2:=E2 * F2
+Then drag down for all rows.
+This multiplies Quantity × UnitPrice for each order.
+(So row-wise Total Sales looks like: 10 × 50 = 500 ; 20 × 10 = 200 ; … etc.)
+
+
+6. Calculate the total sales of Notebooks in the North region only.
+We filter for Region = "North" AND Product = "Notebook", and sum: 2900
+=SUMIFS(H2:H51, C2:C51, "North", D2:D51, "Notebook")
+
+
+7.  Create a column chart showing total sales by product.
+EXCEL FILE ATTACHED .
+8. Insert a line chart showing daily sales trend.
+EXCEL FILE ATTACHED
+
+
+
+
+               *
